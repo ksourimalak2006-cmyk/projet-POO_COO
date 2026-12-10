@@ -1,0 +1,274 @@
+<mxfile host="app.diagrams.net" pages="4">
+  <diagram id="seq1" name="1. Se connecter">
+    <mxGraphModel dx="1202" dy="711" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1000" pageHeight="720" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="p1-2" parent="1" style="text;html=1;align=left;verticalAlign=middle;fontSize=20;fontStyle=1;fontColor=#2B2B2B;" value="Diagramme de séquence 1 : Se connecter" vertex="1">
+          <mxGeometry height="36" width="600" x="20" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="p1-3" parent="1" style="shape=umlFrame;whiteSpace=wrap;html=1;pointerEvents=0;width=50;height=24;fontStyle=1;fontSize=12;fontColor=#2B2B2B;strokeColor=#808080;fillColor=#FFFFFF;" value="alt" vertex="1">
+          <mxGeometry height="312" width="960" x="20" y="328" as="geometry" />
+        </mxCell>
+        <mxCell id="p1-4" edge="1" parent="1" style="endArrow=none;dashed=1;html=1;strokeColor=#808080;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="20" y="538" as="sourcePoint" />
+            <mxPoint x="980" y="538" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p1-L0" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=0;collapsible=0;recursiveResize=0;outlineConnect=0;size=62;rounded=1;arcSize=10;fontSize=14;fontColor=#2B2B2B;strokeColor=#2B2B2B;fillColor=#EDF3E7;" value="&lt;font style=&quot;font-size:11px;font-weight:normal&quot; color=&quot;#666666&quot;&gt;«acteur»&lt;/font&gt;&lt;br&gt;&lt;b&gt;Utilisateur&lt;/b&gt;" vertex="1">
+          <mxGeometry height="610" width="200" x="40" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="p1-L1" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=0;collapsible=0;recursiveResize=0;outlineConnect=0;size=62;rounded=1;arcSize=10;fontSize=14;fontColor=#2B2B2B;strokeColor=#2B2B2B;fillColor=#E7EEF6;" value="&lt;b&gt;ConnexionController&lt;/b&gt;" vertex="1">
+          <mxGeometry height="610" width="200" x="400" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="p1-L2" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=0;collapsible=0;recursiveResize=0;outlineConnect=0;size=62;rounded=1;arcSize=10;fontSize=14;fontColor=#2B2B2B;strokeColor=#2B2B2B;fillColor=#E7EEF6;" value="&lt;b&gt;:Utilisateur&lt;/b&gt;" vertex="1">
+          <mxGeometry height="610" width="200" x="760" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="p1-5" parent="1" style="text;html=1;align=left;verticalAlign=middle;fontSize=12;fontStyle=2;fontColor=#666666;labelBackgroundColor=#FFFFFF;" value="[résultat = vrai]" vertex="1">
+          <mxGeometry height="20" width="230" x="78" y="330" as="geometry" />
+        </mxCell>
+        <mxCell id="p1-6" parent="1" style="text;html=1;align=left;verticalAlign=middle;fontSize=12;fontStyle=2;fontColor=#666666;labelBackgroundColor=#FFFFFF;" value="[résultat = faux]" vertex="1">
+          <mxGeometry height="20" width="230" x="78" y="542" as="geometry" />
+        </mxCell>
+        <mxCell id="p1-M1" edge="1" parent="1" source="p1-L0" style="html=1;edgeStyle=none;rounded=0;endArrow=block;endFill=1;verticalAlign=bottom;align=center;strokeColor=#2B2B2B;strokeWidth=1.3;fontSize=12;fontColor=#2B2B2B;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=0.18689;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0.18689;entryDx=0;entryDy=0;entryPerimeter=0;" target="p1-L1" value="1. saisit e-mail et mot de passe, clique « Se connecter »">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p1-M2" edge="1" parent="1" source="p1-L1" style="html=1;edgeStyle=none;rounded=0;endArrow=block;endFill=1;verticalAlign=bottom;align=center;strokeColor=#2B2B2B;strokeWidth=1.3;fontSize=12;fontColor=#2B2B2B;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=0.27213;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0.27213;entryDx=0;entryDy=0;entryPerimeter=0;" target="p1-L2" value="2. seConnecter(email, mdp)">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p1-M3" edge="1" parent="1" source="p1-L2" style="html=1;edgeStyle=none;rounded=0;endArrow=open;endSize=8;dashed=1;verticalAlign=bottom;align=center;strokeColor=#2B2B2B;strokeWidth=1.3;fontSize=12;fontColor=#2B2B2B;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=0.35738;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0.35738;entryDx=0;entryDy=0;entryPerimeter=0;" target="p1-L1" value="3. résultat : boolean">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p1-M4" edge="1" parent="1" source="p1-L1" style="html=1;edgeStyle=none;rounded=0;endArrow=block;endFill=1;verticalAlign=bottom;align=center;strokeColor=#2B2B2B;strokeWidth=1.3;fontSize=12;fontColor=#2B2B2B;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=0.52459;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0.52459;entryDx=0;entryDy=0;entryPerimeter=0;" target="p1-L2" value="4. getRole()">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p1-M5" edge="1" parent="1" source="p1-L2" style="html=1;edgeStyle=none;rounded=0;endArrow=open;endSize=8;dashed=1;verticalAlign=bottom;align=center;strokeColor=#2B2B2B;strokeWidth=1.3;fontSize=12;fontColor=#2B2B2B;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=0.60984;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0.60984;entryDx=0;entryDy=0;entryPerimeter=0;" target="p1-L1" value="5. « Producteur » ou « Acheteur »">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p1-M6" edge="1" parent="1" source="p1-L1" style="html=1;edgeStyle=none;rounded=0;endArrow=open;endSize=8;dashed=1;verticalAlign=bottom;align=center;strokeColor=#2B2B2B;strokeWidth=1.3;fontSize=12;fontColor=#2B2B2B;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=0.69508;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0.69508;entryDx=0;entryDy=0;entryPerimeter=0;" target="p1-L0" value="6. ouvre l&#39;Espace Producteur ou l&#39;Espace Acheteur">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p1-M7" edge="1" parent="1" source="p1-L1" style="html=1;edgeStyle=none;rounded=0;endArrow=open;endSize=8;dashed=1;verticalAlign=bottom;align=center;strokeColor=#2B2B2B;strokeWidth=1.3;fontSize=12;fontColor=#2B2B2B;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=0.86885;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0.86885;entryDx=0;entryDy=0;entryPerimeter=0;" target="p1-L0" value="7. affiche « Identifiants incorrects »">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="seq2" name="2. Publier un lot">
+    <mxGraphModel dx="1200" dy="800" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1300" pageHeight="980" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="p2-2" value="Diagramme de séquence 2 : Publier un lot" style="text;html=1;align=left;verticalAlign=middle;fontSize=20;fontStyle=1;fontColor=#2B2B2B;" vertex="1" parent="1">
+          <mxGeometry x="20" y="20" width="600" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="p2-3" value="alt" style="shape=umlFrame;whiteSpace=wrap;html=1;pointerEvents=0;width=50;height=24;fontStyle=1;fontSize=12;fontColor=#2B2B2B;strokeColor=#808080;fillColor=#FFFFFF;" vertex="1" parent="1">
+          <mxGeometry x="20" y="276" width="920.0" height="468" as="geometry" />
+        </mxCell>
+        <mxCell id="p2-4" value="" style="endArrow=none;dashed=1;html=1;strokeColor=#808080;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="20" y="590" as="sourcePoint" />
+            <mxPoint x="940.0" y="590" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p2-L0" value="&lt;font style=&quot;font-size:11px;font-weight:normal&quot; color=&quot;#666666&quot;&gt;«acteur»&lt;/font&gt;&lt;br&gt;&lt;b&gt;Producteur&lt;/b&gt;" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=0;collapsible=0;recursiveResize=0;outlineConnect=0;size=62;rounded=1;arcSize=10;fontSize=14;fontColor=#2B2B2B;strokeColor=#2B2B2B;fillColor=#EDF3E7;" vertex="1" parent="1">
+          <mxGeometry x="40.0" y="80" width="200" height="870" as="geometry" />
+        </mxCell>
+        <mxCell id="p2-L1" value="&lt;b&gt;ProducteurController&lt;/b&gt;" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=0;collapsible=0;recursiveResize=0;outlineConnect=0;size=62;rounded=1;arcSize=10;fontSize=14;fontColor=#2B2B2B;strokeColor=#2B2B2B;fillColor=#E7EEF6;" vertex="1" parent="1">
+          <mxGeometry x="380.0" y="80" width="200" height="870" as="geometry" />
+        </mxCell>
+        <mxCell id="p2-L2" value="&lt;b&gt;:DechetRecyclable&lt;/b&gt;" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=0;collapsible=0;recursiveResize=0;outlineConnect=0;size=62;rounded=1;arcSize=10;fontSize=14;fontColor=#2B2B2B;strokeColor=#2B2B2B;fillColor=#E7EEF6;" vertex="1" parent="1">
+          <mxGeometry x="720.0" y="80" width="200" height="870" as="geometry" />
+        </mxCell>
+        <mxCell id="p2-L3" value="&lt;b&gt;:Annonce&lt;/b&gt;" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=0;collapsible=0;recursiveResize=0;outlineConnect=0;size=62;rounded=1;arcSize=10;fontSize=14;fontColor=#2B2B2B;strokeColor=#2B2B2B;fillColor=#E7EEF6;" vertex="1" parent="1">
+          <mxGeometry x="1060.0" y="80" width="200" height="870" as="geometry" />
+        </mxCell>
+        <mxCell id="p2-5" value="[poids ≥ 5]" style="text;html=1;align=left;verticalAlign=middle;fontSize=12;fontStyle=2;fontColor=#666666;labelBackgroundColor=#FFFFFF;" vertex="1" parent="1">
+          <mxGeometry x="78" y="278" width="230" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="p2-6" value="[poids &amp;lt; 5]" style="text;html=1;align=left;verticalAlign=middle;fontSize=12;fontStyle=2;fontColor=#666666;labelBackgroundColor=#FFFFFF;" vertex="1" parent="1">
+          <mxGeometry x="78" y="594" width="230" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="p2-M1" value="1. saisit type, poids, qualité du tri, date" style="html=1;edgeStyle=none;rounded=0;endArrow=block;endFill=1;verticalAlign=bottom;align=center;strokeColor=#2B2B2B;strokeWidth=1.3;fontSize=12;fontColor=#2B2B2B;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=0.13103;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0.13103;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="p2-L0" target="p2-L1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p2-M2" value="2. new DechetRecyclable(type, poids, qualite, date)" style="html=1;edgeStyle=none;rounded=0;endArrow=block;endFill=1;verticalAlign=bottom;align=center;strokeColor=#2B2B2B;strokeWidth=1.3;fontSize=12;fontColor=#2B2B2B;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=0.1908;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0.1908;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="p2-L1" target="p2-L2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p2-M3" value="3. calculerPrix()" style="html=1;edgeStyle=none;rounded=0;endArrow=block;endFill=1;verticalAlign=bottom;align=center;strokeColor=#2B2B2B;strokeWidth=1.3;fontSize=12;fontColor=#2B2B2B;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=0.30805;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0.30805;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="p2-L1" target="p2-L2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p2-M4" value="4. prix indicatif" style="html=1;edgeStyle=none;rounded=0;endArrow=open;endSize=8;dashed=1;verticalAlign=bottom;align=center;strokeColor=#2B2B2B;strokeWidth=1.3;fontSize=12;fontColor=#2B2B2B;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=0.36782;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0.36782;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="p2-L2" target="p2-L1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p2-M5" value="5. getConsignesTri()" style="html=1;edgeStyle=none;rounded=0;endArrow=block;endFill=1;verticalAlign=bottom;align=center;strokeColor=#2B2B2B;strokeWidth=1.3;fontSize=12;fontColor=#2B2B2B;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=0.42759;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0.42759;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="p2-L1" target="p2-L2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p2-M6" value="6. consignes" style="html=1;edgeStyle=none;rounded=0;endArrow=open;endSize=8;dashed=1;verticalAlign=bottom;align=center;strokeColor=#2B2B2B;strokeWidth=1.3;fontSize=12;fontColor=#2B2B2B;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=0.48736;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0.48736;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="p2-L2" target="p2-L1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p2-M7" value="7. affiche le prix et les consignes" style="html=1;edgeStyle=none;rounded=0;endArrow=open;endSize=8;dashed=1;verticalAlign=bottom;align=center;strokeColor=#2B2B2B;strokeWidth=1.3;fontSize=12;fontColor=#2B2B2B;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=0.54713;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0.54713;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="p2-L1" target="p2-L0">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p2-M8" value="8. PoidsInvalideException" style="html=1;edgeStyle=none;rounded=0;endArrow=open;endSize=8;dashed=1;verticalAlign=bottom;align=center;strokeColor=#2B2B2B;strokeWidth=1.3;fontSize=12;fontColor=#2B2B2B;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=0.66897;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0.66897;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="p2-L2" target="p2-L1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p2-M9" value="9. affiche « Un lot pèse au moins 5 kg »" style="html=1;edgeStyle=none;rounded=0;endArrow=open;endSize=8;dashed=1;verticalAlign=bottom;align=center;strokeColor=#2B2B2B;strokeWidth=1.3;fontSize=12;fontColor=#2B2B2B;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=0.72874;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0.72874;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="p2-L1" target="p2-L0">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p2-M10" value="10. clique « Publier »" style="html=1;edgeStyle=none;rounded=0;endArrow=block;endFill=1;verticalAlign=bottom;align=center;strokeColor=#2B2B2B;strokeWidth=1.3;fontSize=12;fontColor=#2B2B2B;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=0.82299;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0.82299;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="p2-L0" target="p2-L1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p2-M11" value="11. new Annonce(producteur, dechet) — statut PUBLIEE" style="html=1;edgeStyle=none;rounded=0;endArrow=block;endFill=1;verticalAlign=bottom;align=center;strokeColor=#2B2B2B;strokeWidth=1.3;fontSize=12;fontColor=#2B2B2B;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=0.88276;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0.88276;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="p2-L1" target="p2-L3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p2-M12" value="12. ajoute le lot au tableau « Mes annonces »" style="html=1;edgeStyle=none;rounded=0;endArrow=open;endSize=8;dashed=1;verticalAlign=bottom;align=center;strokeColor=#2B2B2B;strokeWidth=1.3;fontSize=12;fontColor=#2B2B2B;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=0.94253;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0.94253;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="p2-L1" target="p2-L0">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="seq3" name="3. Réserver un lot">
+    <mxGraphModel dx="1200" dy="800" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1640" pageHeight="948" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="p3-2" value="Diagramme de séquence 3 : Réserver un lot" style="text;html=1;align=left;verticalAlign=middle;fontSize=20;fontStyle=1;fontColor=#2B2B2B;" vertex="1" parent="1">
+          <mxGeometry x="20" y="20" width="600" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="p3-3" value="alt" style="shape=umlFrame;whiteSpace=wrap;html=1;pointerEvents=0;width=50;height=24;fontStyle=1;fontSize=12;fontColor=#2B2B2B;strokeColor=#808080;fillColor=#FFFFFF;" vertex="1" parent="1">
+          <mxGeometry x="20" y="452" width="1600.0" height="416" as="geometry" />
+        </mxCell>
+        <mxCell id="p3-4" value="" style="endArrow=none;dashed=1;html=1;strokeColor=#808080;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="20" y="714" as="sourcePoint" />
+            <mxPoint x="1620.0" y="714" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p3-L0" value="&lt;font style=&quot;font-size:11px;font-weight:normal&quot; color=&quot;#666666&quot;&gt;«acteur»&lt;/font&gt;&lt;br&gt;&lt;b&gt;Acheteur&lt;/b&gt;" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=0;collapsible=0;recursiveResize=0;outlineConnect=0;size=62;rounded=1;arcSize=10;fontSize=14;fontColor=#2B2B2B;strokeColor=#2B2B2B;fillColor=#EDF3E7;" vertex="1" parent="1">
+          <mxGeometry x="40.0" y="80" width="200" height="838" as="geometry" />
+        </mxCell>
+        <mxCell id="p3-L1" value="&lt;b&gt;AcheteurController&lt;/b&gt;" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=0;collapsible=0;recursiveResize=0;outlineConnect=0;size=62;rounded=1;arcSize=10;fontSize=14;fontColor=#2B2B2B;strokeColor=#2B2B2B;fillColor=#E7EEF6;" vertex="1" parent="1">
+          <mxGeometry x="380.0" y="80" width="200" height="838" as="geometry" />
+        </mxCell>
+        <mxCell id="p3-L2" value="&lt;b&gt;:Acheteur&lt;/b&gt;" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=0;collapsible=0;recursiveResize=0;outlineConnect=0;size=62;rounded=1;arcSize=10;fontSize=14;fontColor=#2B2B2B;strokeColor=#2B2B2B;fillColor=#E7EEF6;" vertex="1" parent="1">
+          <mxGeometry x="720.0" y="80" width="200" height="838" as="geometry" />
+        </mxCell>
+        <mxCell id="p3-L3" value="&lt;b&gt;:Annonce&lt;/b&gt;" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=0;collapsible=0;recursiveResize=0;outlineConnect=0;size=62;rounded=1;arcSize=10;fontSize=14;fontColor=#2B2B2B;strokeColor=#2B2B2B;fillColor=#E7EEF6;" vertex="1" parent="1">
+          <mxGeometry x="1060.0" y="80" width="200" height="838" as="geometry" />
+        </mxCell>
+        <mxCell id="p3-L4" value="&lt;b&gt;:Producteur&lt;/b&gt;" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=0;collapsible=0;recursiveResize=0;outlineConnect=0;size=62;rounded=1;arcSize=10;fontSize=14;fontColor=#2B2B2B;strokeColor=#2B2B2B;fillColor=#E7EEF6;" vertex="1" parent="1">
+          <mxGeometry x="1400.0" y="80" width="200" height="838" as="geometry" />
+        </mxCell>
+        <mxCell id="p3-5" value="[type accepté et capacité suffisante]" style="text;html=1;align=left;verticalAlign=middle;fontSize=12;fontStyle=2;fontColor=#666666;labelBackgroundColor=#FFFFFF;" vertex="1" parent="1">
+          <mxGeometry x="78" y="454" width="230" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="p3-6" value="[capacité dépassée]" style="text;html=1;align=left;verticalAlign=middle;fontSize=12;fontStyle=2;fontColor=#666666;labelBackgroundColor=#FFFFFF;" vertex="1" parent="1">
+          <mxGeometry x="78" y="718" width="230" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="p3-M1" value="1. sélectionne un lot, clique « Réserver »" style="html=1;edgeStyle=none;rounded=0;endArrow=block;endFill=1;verticalAlign=bottom;align=center;strokeColor=#2B2B2B;strokeWidth=1.3;fontSize=12;fontColor=#2B2B2B;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=0.13604;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0.13604;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="p3-L0" target="p3-L1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p3-M2" value="2. reserver(annonce)" style="html=1;edgeStyle=none;rounded=0;endArrow=block;endFill=1;verticalAlign=bottom;align=center;strokeColor=#2B2B2B;strokeWidth=1.3;fontSize=12;fontColor=#2B2B2B;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=0.19809;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0.19809;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="p3-L1" target="p3-L2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p3-M3" value="3. accepte(dechet)" style="html=1;edgeStyle=none;rounded=0;endArrow=block;endFill=1;verticalAlign=middle;align=left;spacingLeft=8;strokeColor=#2B2B2B;strokeWidth=1.3;fontSize=12;fontColor=#2B2B2B;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=0.26014;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0.29833;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="p3-L2" target="p3-L2">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="860" y="298" />
+              <mxPoint x="860" y="330" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p3-M4" value="4. capaciteRestante()" style="html=1;edgeStyle=none;rounded=0;endArrow=block;endFill=1;verticalAlign=middle;align=left;spacingLeft=8;strokeColor=#2B2B2B;strokeWidth=1.3;fontSize=12;fontColor=#2B2B2B;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=0.36516;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0.40334;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="p3-L2" target="p3-L2">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="860" y="386" />
+              <mxPoint x="860" y="418" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p3-M5" value="5. reserver(this) — statut RESERVEE" style="html=1;edgeStyle=none;rounded=0;endArrow=block;endFill=1;verticalAlign=bottom;align=center;strokeColor=#2B2B2B;strokeWidth=1.3;fontSize=12;fontColor=#2B2B2B;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=0.52983;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0.52983;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="p3-L2" target="p3-L3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p3-M6" value="6. recevoirNotification(« Votre lot a été réservé »)" style="html=1;edgeStyle=none;rounded=0;endArrow=block;endFill=1;verticalAlign=bottom;align=center;strokeColor=#2B2B2B;strokeWidth=1.3;fontSize=12;fontColor=#2B2B2B;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=0.59189;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0.59189;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="p3-L3" target="p3-L4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p3-M7" value="7. réservation effectuée" style="html=1;edgeStyle=none;rounded=0;endArrow=open;endSize=8;dashed=1;verticalAlign=bottom;align=center;strokeColor=#2B2B2B;strokeWidth=1.3;fontSize=12;fontColor=#2B2B2B;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=0.65394;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0.65394;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="p3-L2" target="p3-L1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p3-M8" value="8. affiche « Lot réservé »" style="html=1;edgeStyle=none;rounded=0;endArrow=open;endSize=8;dashed=1;verticalAlign=bottom;align=center;strokeColor=#2B2B2B;strokeWidth=1.3;fontSize=12;fontColor=#2B2B2B;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=0.71599;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0.71599;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="p3-L1" target="p3-L0">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p3-M9" value="9. CapaciteDepasseeException" style="html=1;edgeStyle=none;rounded=0;endArrow=open;endSize=8;dashed=1;verticalAlign=bottom;align=center;strokeColor=#2B2B2B;strokeWidth=1.3;fontSize=12;fontColor=#2B2B2B;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=0.84248;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0.84248;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="p3-L2" target="p3-L1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p3-M10" value="10. affiche « Capacité mensuelle dépassée »" style="html=1;edgeStyle=none;rounded=0;endArrow=open;endSize=8;dashed=1;verticalAlign=bottom;align=center;strokeColor=#2B2B2B;strokeWidth=1.3;fontSize=12;fontColor=#2B2B2B;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=0.90453;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0.90453;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="p3-L1" target="p3-L0">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="seq4" name="4. Confirmer une collecte">
+    <mxGraphModel dx="1200" dy="800" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="2030" pageHeight="726" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="p4-2" value="Diagramme de séquence 4 : Confirmer une collecte" style="text;html=1;align=left;verticalAlign=middle;fontSize=20;fontStyle=1;fontColor=#2B2B2B;" vertex="1" parent="1">
+          <mxGeometry x="20" y="20" width="600" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="p4-L0" value="&lt;font style=&quot;font-size:11px;font-weight:normal&quot; color=&quot;#666666&quot;&gt;«acteur»&lt;/font&gt;&lt;br&gt;&lt;b&gt;Acheteur&lt;/b&gt;" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=0;collapsible=0;recursiveResize=0;outlineConnect=0;size=62;rounded=1;arcSize=10;fontSize=14;fontColor=#2B2B2B;strokeColor=#2B2B2B;fillColor=#EDF3E7;" vertex="1" parent="1">
+          <mxGeometry x="40.0" y="80" width="200" height="616" as="geometry" />
+        </mxCell>
+        <mxCell id="p4-L1" value="&lt;b&gt;AcheteurController&lt;/b&gt;" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=0;collapsible=0;recursiveResize=0;outlineConnect=0;size=62;rounded=1;arcSize=10;fontSize=14;fontColor=#2B2B2B;strokeColor=#2B2B2B;fillColor=#E7EEF6;" vertex="1" parent="1">
+          <mxGeometry x="390.0" y="80" width="200" height="616" as="geometry" />
+        </mxCell>
+        <mxCell id="p4-L2" value="&lt;b&gt;:Collecte&lt;/b&gt;" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=0;collapsible=0;recursiveResize=0;outlineConnect=0;size=62;rounded=1;arcSize=10;fontSize=14;fontColor=#2B2B2B;strokeColor=#2B2B2B;fillColor=#E7EEF6;" vertex="1" parent="1">
+          <mxGeometry x="740.0" y="80" width="200" height="616" as="geometry" />
+        </mxCell>
+        <mxCell id="p4-L3" value="&lt;b&gt;:Annonce&lt;/b&gt;" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=0;collapsible=0;recursiveResize=0;outlineConnect=0;size=62;rounded=1;arcSize=10;fontSize=14;fontColor=#2B2B2B;strokeColor=#2B2B2B;fillColor=#E7EEF6;" vertex="1" parent="1">
+          <mxGeometry x="1090.0" y="80" width="200" height="616" as="geometry" />
+        </mxCell>
+        <mxCell id="p4-L4" value="&lt;b&gt;:Transaction&lt;/b&gt;" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=0;collapsible=0;recursiveResize=0;outlineConnect=0;size=62;rounded=1;arcSize=10;fontSize=14;fontColor=#2B2B2B;strokeColor=#2B2B2B;fillColor=#E7EEF6;" vertex="1" parent="1">
+          <mxGeometry x="1440.0" y="80" width="200" height="616" as="geometry" />
+        </mxCell>
+        <mxCell id="p4-L5" value="&lt;b&gt;:Producteur&lt;/b&gt;" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=0;collapsible=0;recursiveResize=0;outlineConnect=0;size=62;rounded=1;arcSize=10;fontSize=14;fontColor=#2B2B2B;strokeColor=#2B2B2B;fillColor=#E7EEF6;" vertex="1" parent="1">
+          <mxGeometry x="1790.0" y="80" width="200" height="616" as="geometry" />
+        </mxCell>
+        <mxCell id="p4-M1" value="1. saisit le poids réel, clique « Confirmer »" style="html=1;edgeStyle=none;rounded=0;endArrow=block;endFill=1;verticalAlign=bottom;align=center;strokeColor=#2B2B2B;strokeWidth=1.3;fontSize=12;fontColor=#2B2B2B;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=0.18506;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0.18506;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="p4-L0" target="p4-L1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p4-M2" value="2. confirmer(annonce, poidsReel)" style="html=1;edgeStyle=none;rounded=0;endArrow=block;endFill=1;verticalAlign=bottom;align=center;strokeColor=#2B2B2B;strokeWidth=1.3;fontSize=12;fontColor=#2B2B2B;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=0.26948;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0.26948;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="p4-L1" target="p4-L2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p4-M3" value="3. marquerCollectee() — statut COLLECTEE" style="html=1;edgeStyle=none;rounded=0;endArrow=block;endFill=1;verticalAlign=bottom;align=center;strokeColor=#2B2B2B;strokeWidth=1.3;fontSize=12;fontColor=#2B2B2B;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=0.3539;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0.3539;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="p4-L2" target="p4-L3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p4-M4" value="4. new Transaction(annonce, poidsReel)" style="html=1;edgeStyle=none;rounded=0;endArrow=block;endFill=1;verticalAlign=bottom;align=center;strokeColor=#2B2B2B;strokeWidth=1.3;fontSize=12;fontColor=#2B2B2B;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=0.43831;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0.43831;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="p4-L2" target="p4-L4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p4-M5" value="5. calcule montant et commission (10 %)" style="html=1;edgeStyle=none;rounded=0;endArrow=block;endFill=1;verticalAlign=middle;align=left;spacingLeft=8;strokeColor=#2B2B2B;strokeWidth=1.3;fontSize=12;fontColor=#2B2B2B;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=0.52273;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0.57468;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="p4-L4" target="p4-L4">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1580" y="402" />
+              <mxPoint x="1580" y="434" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p4-M6" value="6. ajouterEcoPoints(poidsReel, qualite)" style="html=1;edgeStyle=none;rounded=0;endArrow=block;endFill=1;verticalAlign=bottom;align=center;strokeColor=#2B2B2B;strokeWidth=1.3;fontSize=12;fontColor=#2B2B2B;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=0.66558;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0.66558;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="p4-L2" target="p4-L5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p4-M7" value="7. recevoirNotification(« Lot collecté »)" style="html=1;edgeStyle=none;rounded=0;endArrow=block;endFill=1;verticalAlign=bottom;align=center;strokeColor=#2B2B2B;strokeWidth=1.3;fontSize=12;fontColor=#2B2B2B;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=0.75;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0.75;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="p4-L2" target="p4-L5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p4-M8" value="8. transaction" style="html=1;edgeStyle=none;rounded=0;endArrow=open;endSize=8;dashed=1;verticalAlign=bottom;align=center;strokeColor=#2B2B2B;strokeWidth=1.3;fontSize=12;fontColor=#2B2B2B;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=0.83442;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0.83442;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="p4-L2" target="p4-L1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p4-M9" value="9. affiche le montant et propose de noter le producteur" style="html=1;edgeStyle=none;rounded=0;endArrow=open;endSize=8;dashed=1;verticalAlign=bottom;align=center;strokeColor=#2B2B2B;strokeWidth=1.3;fontSize=12;fontColor=#2B2B2B;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=0.91883;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0.91883;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="p4-L1" target="p4-L0">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
