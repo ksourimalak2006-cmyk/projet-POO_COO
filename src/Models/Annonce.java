@@ -105,8 +105,7 @@ public class Annonce {
 
     @Override
     public String toString() {
-        return "Annonce n°" + id + " (" + statut + ")";
-    }
+        return "Annonce n°" + id + " (" + statut + ")";}
 }
 
 

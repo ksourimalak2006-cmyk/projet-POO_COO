@@ -40,8 +40,7 @@ public class Transaction {
         return arrondir(montant - commission);
     }
     private double arrondir(double valeur) {
-        return Math.round(valeur * 1000) / 1000.0;
-    }
+        return Math.round(valeur * 1000) / 1000.0;}
 
     // ===================== GETTERS =====================
 
