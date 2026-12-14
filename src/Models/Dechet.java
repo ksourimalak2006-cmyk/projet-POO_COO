@@ -60,6 +60,10 @@ public abstract class Dechet implements Valorisable {
     public void setDateDisponibilite(LocalDate dateDisponibilite) {
         this.dateDisponibilite = dateDisponibilite;
     }
+    @Override
+    public int calculerEcoPoints() {
+        return (int) (calculerCO2Evite() * 10);
+    }
 
     // Calcul du prix
     @Override
