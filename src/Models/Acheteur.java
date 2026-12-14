@@ -1,10 +1,13 @@
 package Models;
 
+import Models.enums.TypeAcheteur;
 import Models.enums.TypeOrganique;
 
 import java.util.ArrayList;
 import java.util.Collections;
 import java.util.List;
+
+import static Models.enums.TypeAcheteur.*;
 
 public class Acheteur extends Utilisateur implements Evaluable {
     private TypeAcheteur typeAcheteur;
