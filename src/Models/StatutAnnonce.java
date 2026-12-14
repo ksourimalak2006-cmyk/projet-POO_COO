@@ -5,5 +5,4 @@ public enum StatutAnnonce {
     RESERVEE,   // un acheteur a bloqué le lot
     COLLECTEE,  // l'acheteur est venu chercher les déchets
     ANNULEE     // le producteur a retiré son lot
-
 }

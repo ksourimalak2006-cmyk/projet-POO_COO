@@ -35,9 +35,7 @@ public class Transaction {
         this.commission = arrondir(montant * TAUX_COMMISSION);
     }
 
-    /**
-     * Ce que le producteur touche vraiment : le montant moins la commission.
-     */
+
     public double getMontantProducteur() {
         return arrondir(montant - commission);
     }
