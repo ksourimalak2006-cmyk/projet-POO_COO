@@ -20,8 +20,8 @@ public class Acheteur extends Utilisateur implements Evaluable {
         setCapaciteMensuelle(capaciteMensuelle);
     }
 
-    /**
-     * RG06 : recyclage -> recyclables ; compostage -> organiques sauf huile ;
+    /* recyclage -> recyclables ;
+       compostage -> organiques sauf huile ;
      * méthanisation -> tous les organiques.
      */
     public boolean accepte(Dechet d) {
@@ -42,8 +42,6 @@ public class Acheteur extends Utilisateur implements Evaluable {
     public double capaciteRestante() {
         return capaciteMensuelle - quantiteRecue;
     }
-
-    /** RG06 + RG07 : vérifie le type et la capacité, puis réserve l'annonce. */
     public void reserver(Annonce a) throws CapaciteDepasseeException {
         Dechet d = a.getDechet();
         if (!accepte(d)) {
@@ -57,12 +55,12 @@ public class Acheteur extends Utilisateur implements Evaluable {
         quantiteRecue += d.getPoids();
     }
 
-    /** À appeler si une réservation expire (RG09) ou est annulée. */
+    /* À appeler si une réservation expire  ou est annulée. */
     public void libererCapacite(double poids) {
         quantiteRecue = Math.max(0, quantiteRecue - poids);
     }
 
-    /** À appeler au début de chaque mois. */
+    /* À appeler au début de chaque mois. */
     public void reinitialiserMois() {
         quantiteRecue = 0;
     }
@@ -91,7 +89,6 @@ public class Acheteur extends Utilisateur implements Evaluable {
     public double getQuantiteRecue() { return quantiteRecue; }
     public List<Integer> getNotes() { return Collections.unmodifiableList(notes); }
 
-    /** F12 : déclarer les types acceptés et la capacité. */
     public void setTypeAcheteur(TypeAcheteur typeAcheteur) { this.typeAcheteur = typeAcheteur; }
 
     public void setCapaciteMensuelle(double capaciteMensuelle) {
