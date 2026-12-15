@@ -1,35 +1,422 @@
-.fond { -fx-background-color: #f4f1e6; }
-.carte { -fx-background-color: white; -fx-background-radius: 10; -fx-border-color: #d9d4bf; -fx-border-radius: 10; }
-.titre { -fx-font-size: 28px; -fx-font-weight: bold; -fx-text-fill: #1f5a38; }
-.sous-titre { -fx-text-fill: #4a5a4f; }
-.champ-label { -fx-text-fill: #4a5a4f; -fx-font-size: 12px; }
-.erreur { -fx-text-fill: #8c1d18; }
-.info { -fx-background-color: #e8f1ea; -fx-text-fill: #1f5a38; -fx-padding: 8 10 8 10; -fx-background-radius: 6; -fx-font-size: 12px; }
-.bouton { -fx-background-color: #2e7d4f; -fx-text-fill: white; -fx-font-weight: bold; -fx-background-radius: 6; -fx-cursor: hand; -fx-padding: 8 16 8 16; }
-.bouton:hover { -fx-background-color: #276a43; }
-.bouton-secondaire { -fx-background-color: white; -fx-text-fill: #1f5a38; -fx-border-color: #2e7d4f; -fx-border-radius: 6; -fx-background-radius: 6; -fx-font-weight: bold; -fx-cursor: hand; -fx-padding: 8 16 8 16; }
-.text-field, .password-field, .combo-box, .date-picker { -fx-background-radius: 6; -fx-border-color: #b9b39c; -fx-border-radius: 6; -fx-background-color: white; }
+/* =====================================================================
+   EcoCity — thème professionnel « Recyclage »
+   Logo : symbole du recyclage + feuille. Connexion : scène de tri sélectif.
+   Tableaux de bord : motif discret d'icônes de recyclage.
+   Aucun changement de code : seules les styleClass des FXML sont utilisées.
+   Images : view/images/
+   ===================================================================== */
 
-/* Barre latérale */
-.sidebar { -fx-background-color: #1f5a38; }
-.logo { -fx-font-size: 20px; -fx-font-weight: bold; -fx-text-fill: white; }
-.role { -fx-text-fill: #cfe3d6; -fx-font-size: 12px; -fx-padding: 0 0 12 0; }
-.nav-btn { -fx-background-color: transparent; -fx-text-fill: white; -fx-alignment: CENTER_LEFT; -fx-padding: 10 12 10 12; -fx-background-radius: 6; -fx-cursor: hand; }
-.nav-btn:hover { -fx-background-color: #2e7d4f; }
-.nav-actif, .nav-actif:hover { -fx-background-color: #f4f1e6; -fx-text-fill: #1f5a38; -fx-font-weight: bold; }
+/* ---------- Palette ---------- */
+.root {
+    -primaire:        #1f7a4d;   /* vert de marque            */
+    -primaire-hover:  #186640;
+    -primaire-actif:  #11502f;
+    -primaire-pale:   #e8f3ec;   /* fonds de sélection         */
+    -nuit:            #0f3d2e;   /* barre du haut              */
+    -texte:           #1c2b25;
+    -texte-2:         #5b6b64;   /* textes secondaires         */
+    -texte-3:         #8a9993;   /* indications                */
+    -ligne:           #dfe5e2;   /* bordures                   */
+    -ligne-forte:     #c9d2cd;
+    -surface:         #ffffff;
+    -surface-2:       #f6f8f7;
+    -danger:          #c0392b;
+    -danger-pale:     #fdecea;
 
-/* Cartes et panneaux */
-.panel { -fx-background-color: white; -fx-border-color: #d9d4bf; -fx-border-radius: 8; -fx-background-radius: 8; -fx-padding: 14; }
-.panel-titre { -fx-font-size: 14px; -fx-font-weight: bold; -fx-text-fill: #1f5a38; }
-.stat { -fx-background-color: white; -fx-border-color: #d9d4bf; -fx-border-radius: 8; -fx-background-radius: 8; -fx-padding: 10 14 10 14; }
-.stat-label { -fx-text-fill: #4a5a4f; -fx-font-size: 11px; }
-.stat-valeur { -fx-font-size: 20px; -fx-font-weight: bold; -fx-text-fill: #1f5a38; }
-.table-view .column-header { -fx-background-color: #e6e2d3; }
+    -fx-font-family: "Segoe UI";
+    -fx-font-size: 13px;
+    -fx-text-fill: -texte;
+    -fx-focus-color: -primaire;
+    -fx-faint-focus-color: rgba(31, 122, 77, 0.18);
+    -fx-accent: -primaire;
+}
 
-/* Barre du haut et onglets */
-.topbar { -fx-background-color: #1f5a38; -fx-padding: 10 18 10 18; }
-.role-top { -fx-text-fill: #cfe3d6; -fx-font-size: 12px; }
-.topbar-label { -fx-text-fill: white; -fx-font-size: 12px; }
-.topbar-btn { -fx-background-color: transparent; -fx-text-fill: white; -fx-border-color: #cfe3d6; -fx-border-radius: 6; -fx-background-radius: 6; -fx-cursor: hand; }
-.topbar-btn:hover { -fx-background-color: #2e7d4f; }
-.tab-pane > .tab-content-area { -fx-background-color: #f4f1e6; }
+/* ---------- Fond des tableaux de bord : motif d'icônes de recyclage ---------- */
+.fond {
+    -fx-background-color: #f4f7f5;
+    -fx-background-image: url("images/motif.png");
+    -fx-background-repeat: repeat;
+}
+
+/* ---------- Connexion et inscription (racine StackPane) : scène de tri ---------- */
+StackPane.fond {
+    -fx-background-color: #e3f4ec;
+    -fx-background-image: url("images/connexion.jpg");
+    -fx-background-size: cover;
+    -fx-background-position: center bottom;
+    -fx-background-repeat: no-repeat;
+}
+StackPane.fond .carte {
+    -fx-effect: dropshadow(gaussian, rgba(15, 61, 46, 0.30), 36, 0.05, 0, 12);
+}
+
+/* =====================================================================
+   BARRE DU HAUT
+   ===================================================================== */
+.topbar {
+    -fx-background-color: -nuit;
+    -fx-padding: 10 24 10 24;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.18), 8, 0, 0, 2);
+}
+
+.logo {
+    -fx-graphic: url("images/logo-petit.png");
+    -fx-graphic-text-gap: 10;
+    -fx-text-fill: white;
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+}
+
+.role-top {
+    -fx-text-fill: rgba(255, 255, 255, 0.85);
+    -fx-font-size: 12px;
+    -fx-padding: 0 0 0 12;
+    -fx-border-color: transparent transparent transparent rgba(255, 255, 255, 0.3);
+    -fx-border-width: 0 0 0 1;
+}
+
+.topbar-label {
+    -fx-text-fill: rgba(255, 255, 255, 0.85);
+    -fx-font-size: 12px;
+}
+
+.topbar-btn {
+    -fx-background-color: transparent;
+    -fx-background-radius: 6;
+    -fx-text-fill: rgba(255, 255, 255, 0.9);
+    -fx-font-size: 12.5px;
+    -fx-padding: 6 12 6 12;
+    -fx-cursor: hand;
+}
+.topbar-btn:hover {
+    -fx-background-color: rgba(255, 255, 255, 0.12);
+    -fx-text-fill: white;
+}
+.topbar-btn:pressed {
+    -fx-background-color: rgba(255, 255, 255, 0.2);
+}
+
+/* =====================================================================
+   CARTE CENTRALE (connexion / inscription)
+   ===================================================================== */
+.carte {
+    -fx-background-color: -surface;
+    -fx-background-radius: 14;
+    -fx-border-color: -ligne;
+    -fx-border-radius: 14;
+    -fx-effect: dropshadow(gaussian, rgba(15, 61, 46, 0.14), 32, 0, 0, 10);
+}
+
+.titre {
+    -fx-graphic: url("images/logo-grand.png");
+    -fx-content-display: top;
+    -fx-graphic-text-gap: 14;
+    -fx-text-fill: -nuit;
+    -fx-font-size: 26px;
+    -fx-font-weight: bold;
+}
+
+.sous-titre {
+    -fx-text-fill: -texte-2;
+    -fx-font-size: 14px;
+    -fx-padding: 0 0 12 0;
+}
+
+.champ-label {
+    -fx-text-fill: -texte;
+    -fx-font-size: 12.5px;
+    -fx-font-weight: bold;
+}
+
+/* ---------- Champs de saisie ---------- */
+.text-field, .password-field, .combo-box, .date-picker {
+    -fx-background-color: -surface;
+    -fx-background-radius: 6;
+    -fx-border-color: -ligne-forte;
+    -fx-border-radius: 6;
+    -fx-padding: 7 10 7 10;
+    -fx-prompt-text-fill: -texte-3;
+}
+.date-picker > .text-field {
+    -fx-background-color: transparent;
+    -fx-border-color: transparent;
+    -fx-padding: 0;
+}
+.text-field:hover, .password-field:hover, .combo-box:hover, .date-picker:hover {
+    -fx-border-color: #aab7b0;
+}
+.text-field:focused, .password-field:focused,
+.combo-box:focused, .date-picker:focused {
+    -fx-border-color: -primaire;
+    -fx-effect: dropshadow(gaussian, rgba(31, 122, 77, 0.22), 6, 0.4, 0, 0);
+}
+.combo-box .arrow, .date-picker .arrow {
+    -fx-background-color: -texte-2;
+}
+.combo-box .arrow-button, .date-picker .arrow-button {
+    -fx-background-color: transparent;
+}
+.combo-box-popup .list-view {
+    -fx-background-color: -surface;
+    -fx-background-radius: 6;
+    -fx-border-color: -ligne;
+    -fx-border-radius: 6;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.12), 12, 0, 0, 4);
+}
+.combo-box-popup .list-cell {
+    -fx-padding: 7 10 7 10;
+    -fx-background-color: -surface;
+}
+.combo-box-popup .list-cell:hover {
+    -fx-background-color: -surface-2;
+}
+.combo-box-popup .list-cell:filled:selected {
+    -fx-background-color: -primaire-pale;
+    -fx-text-fill: -primaire-actif;
+}
+
+/* =====================================================================
+   BOUTONS
+   ===================================================================== */
+.bouton {
+    -fx-background-color: -primaire;
+    -fx-background-radius: 6;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-font-size: 13px;
+    -fx-padding: 9 20 9 20;
+    -fx-cursor: hand;
+    -fx-effect: dropshadow(gaussian, rgba(15, 61, 46, 0.18), 4, 0, 0, 1);
+}
+.bouton:hover {
+    -fx-background-color: -primaire-hover;
+}
+.bouton:pressed {
+    -fx-background-color: -primaire-actif;
+    -fx-effect: none;
+}
+.bouton:focused {
+    -fx-border-color: rgba(31, 122, 77, 0.35);
+    -fx-border-width: 2;
+    -fx-border-radius: 7;
+    -fx-border-insets: -3;
+}
+
+.bouton-secondaire {
+    -fx-background-color: -surface;
+    -fx-background-radius: 6;
+    -fx-border-color: -ligne-forte;
+    -fx-border-radius: 6;
+    -fx-text-fill: -texte;
+    -fx-font-weight: bold;
+    -fx-padding: 8 18 8 18;
+    -fx-cursor: hand;
+}
+.bouton-secondaire:hover {
+    -fx-background-color: -surface-2;
+    -fx-border-color: #aab7b0;
+}
+.bouton-secondaire:pressed {
+    -fx-background-color: #eaefec;
+}
+
+.hyperlink {
+    -fx-text-fill: -primaire;
+    -fx-border-color: transparent;
+    -fx-cursor: hand;
+}
+.hyperlink:hover {
+    -fx-text-fill: -primaire-actif;
+    -fx-underline: true;
+}
+.hyperlink:visited {
+    -fx-text-fill: -primaire;
+}
+
+/* =====================================================================
+   INDICATEURS (cartes de statistiques)
+   ===================================================================== */
+.stat {
+    -fx-background-color: -primaire, -surface;
+    -fx-background-insets: 0, 3 0 0 0;
+    -fx-background-radius: 10, 0 0 10 10;
+    -fx-border-color: -ligne;
+    -fx-border-radius: 10;
+    -fx-padding: 14 18 14 18;
+    -fx-spacing: 6;
+    -fx-effect: dropshadow(gaussian, rgba(15, 61, 46, 0.06), 10, 0, 0, 2);
+}
+.stat-label {
+    -fx-text-fill: -texte-2;
+    -fx-font-size: 12px;
+}
+.stat-valeur {
+    -fx-text-fill: -texte;
+    -fx-font-size: 24px;
+    -fx-font-weight: bold;
+}
+
+/* =====================================================================
+   PANNEAUX
+   ===================================================================== */
+.panel {
+    -fx-background-color: -surface;
+    -fx-background-radius: 10;
+    -fx-border-color: -ligne;
+    -fx-border-radius: 10;
+    -fx-padding: 16 18 16 18;
+    -fx-effect: dropshadow(gaussian, rgba(15, 61, 46, 0.06), 10, 0, 0, 2);
+}
+.panel-titre {
+    -fx-graphic: url("images/puce.png");
+    -fx-graphic-text-gap: 8;
+    -fx-text-fill: -texte;
+    -fx-font-size: 15px;
+    -fx-font-weight: bold;
+    -fx-padding: 0 0 4 0;
+}
+
+/* =====================================================================
+   TABLEAUX
+   ===================================================================== */
+.table-view {
+    -fx-background-color: -surface;
+    -fx-background-radius: 8;
+    -fx-border-color: -ligne;
+    -fx-border-radius: 8;
+    -fx-padding: 0;
+    -fx-table-cell-border-color: transparent;
+}
+.table-view:focused {
+    -fx-background-insets: 0;
+    -fx-border-color: -ligne;
+}
+.table-view .column-header-background {
+    -fx-background-color: -surface-2;
+    -fx-background-radius: 8 8 0 0;
+    -fx-border-color: transparent transparent -ligne transparent;
+    -fx-border-width: 0 0 1 0;
+}
+.table-view .column-header, .table-view .filler {
+    -fx-background-color: transparent;
+    -fx-border-color: transparent;
+    -fx-size: 36;
+}
+.table-view .column-header .label {
+    -fx-text-fill: -texte-2;
+    -fx-font-size: 12px;
+    -fx-font-weight: bold;
+    -fx-alignment: center-left;
+    -fx-padding: 0 12 0 12;
+}
+.table-row-cell {
+    -fx-background-color: -surface;
+    -fx-border-color: transparent transparent #eef2f0 transparent;
+    -fx-border-width: 0 0 1 0;
+    -fx-cell-size: 36;
+}
+.table-row-cell:hover {
+    -fx-background-color: -surface-2;
+}
+.table-row-cell:selected {
+    -fx-background-color: -primaire-pale;
+    -fx-border-color: transparent transparent #eef2f0 transparent;
+}
+.table-row-cell:selected .table-cell {
+    -fx-text-fill: -primaire-actif;
+}
+.table-cell {
+    -fx-text-fill: -texte;
+    -fx-padding: 0 12 0 12;
+    -fx-alignment: center-left;
+}
+.table-view .placeholder .label {
+    -fx-text-fill: -texte-3;
+}
+
+/* =====================================================================
+   MESSAGES
+   ===================================================================== */
+.erreur {
+    -fx-text-fill: -danger;
+    -fx-font-size: 12.5px;
+}
+.info {
+    -fx-text-fill: -texte-2;
+    -fx-font-size: 12.5px;
+}
+
+/* =====================================================================
+   JAUGE DE CAPACITÉ (acheteur)
+   ===================================================================== */
+.progress-bar {
+    -fx-indeterminate-bar-length: 60;
+}
+.progress-bar .track {
+    -fx-background-color: rgba(255, 255, 255, 0.18);
+    -fx-background-radius: 4;
+    -fx-background-insets: 0;
+}
+.progress-bar .bar {
+    -fx-background-color: #7fd3a5;
+    -fx-background-radius: 4;
+    -fx-background-insets: 0;
+    -fx-padding: 4;
+}
+
+/* =====================================================================
+   GRAPHIQUE (admin)
+   ===================================================================== */
+.chart {
+    -fx-padding: 4;
+}
+.chart-plot-background {
+    -fx-background-color: transparent;
+}
+.chart-vertical-grid-lines {
+    -fx-stroke: transparent;
+}
+.chart-horizontal-grid-lines {
+    -fx-stroke: #eef2f0;
+}
+.chart-alternative-row-fill {
+    -fx-fill: transparent;
+}
+.default-color0.chart-bar {
+    -fx-bar-fill: -primaire;
+    -fx-background-radius: 3 3 0 0;
+}
+.axis {
+    -fx-tick-label-fill: -texte-2;
+    -fx-tick-label-font-size: 11px;
+}
+.axis:bottom {
+    -fx-border-color: -ligne transparent transparent transparent;
+}
+.axis:left {
+    -fx-border-color: transparent;
+}
+
+/* ---------- Barres de défilement ---------- */
+.scroll-bar {
+    -fx-background-color: transparent;
+}
+.scroll-bar .thumb {
+    -fx-background-color: #cfd8d3;
+    -fx-background-radius: 6;
+}
+.scroll-bar .thumb:hover {
+    -fx-background-color: #b5c1bb;
+}
+.scroll-bar .increment-button, .scroll-bar .decrement-button {
+    -fx-background-color: transparent;
+    -fx-padding: 2;
+}
+
+/* ---------- Infobulles ---------- */
+.tooltip {
+    -fx-background-color: -nuit;
+    -fx-text-fill: white;
+    -fx-background-radius: 6;
+    -fx-font-size: 12px;
+}
