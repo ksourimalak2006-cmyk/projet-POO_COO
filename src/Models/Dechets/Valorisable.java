@@ -1,5 +1,5 @@
 
-package Models;
+package Models.Dechets;
 
 public interface Valorisable {
 

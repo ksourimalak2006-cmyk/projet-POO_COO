@@ -1,4 +1,4 @@
-package Models;
+package Models.Dechets;
 
 import Models.enums.TypeRecyclable;
 import Models.exceptions.PoidsInvalideException;

@@ -1,4 +1,6 @@
 package Models;
+import Models.Dechets.Dechet;
+
 import java.time.LocalDate;
 
 public class Transaction {

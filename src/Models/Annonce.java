@@ -1,4 +1,7 @@
 package Models;
+import Models.Dechets.Dechet;
+import Models.enums.StatutAnnonce;
+
 import java.time.LocalDateTime;
 public class Annonce {
     // (Valeur à confirmer avec l'équipe.)

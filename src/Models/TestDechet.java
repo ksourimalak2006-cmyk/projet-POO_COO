@@ -1,5 +1,6 @@
 package Models;
 
+import Models.Dechets.DechetRecyclable;
 import Models.enums.QualiteTri;
 import Models.enums.TypeRecyclable;
 import Models.exceptions.PoidsInvalideException;

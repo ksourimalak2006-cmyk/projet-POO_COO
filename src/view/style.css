@@ -1,0 +1,19 @@
+.fond {-fx-background-color: #f4f1e6; }
+        .carte { -fx-background-color: white;
+        -fx-background-radius: 10;
+        -fx-border-color: #d9d4bf;
+        -fx-border-radius: 10; }
+
+        .titre { -fx-font-size: 28px;
+        -fx-font-weight: bold;
+        -fx-text-fill: #1f5a38; }
+
+        .sous-titre { -fx-text-fill: #4a5a4f; }
+
+        .erreur { -fx-text-fill: #8c1d18; }
+
+        .bouton { -fx-background-color: #2e7d4f;
+        -fx-text-fill: white;
+        -fx-font-weight: bold;
+        -fx-background-radius: 6;
+        -fx-cursor: hand; }

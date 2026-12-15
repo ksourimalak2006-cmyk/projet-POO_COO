@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Hyperlink?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.shape.Rectangle?>
+<?import javafx.scene.text.Font?>
+<?import javafx.scene.text.Text?>
+
+
+<AnchorPane prefHeight="429.0" prefWidth="593.0" xmlns="http://javafx.com/javafx/27.0.1.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="CONTROLLER_NAME">
+   <children>
+      <Rectangle arcHeight="5.0" arcWidth="5.0" fill="WHITE" height="339.0" layoutX="115.0" layoutY="44.0" stroke="#c48c00" strokeType="INSIDE" width="362.0" />
+      <Text fill="#00710d" layoutX="234.0" layoutY="89.0" strokeType="OUTSIDE" strokeWidth="0.0" text="EcoCity">
+         <font>
+            <Font name="Arial Bold Italic" size="36.0" />
+         </font>
+      </Text>
+      <Text fill="#00710d" layoutX="173.0" layoutY="117.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Connectez-vous à votre espace">
+         <font>
+            <Font name="System Bold" size="18.0" />
+         </font>
+      </Text>
+      <Text layoutX="137.0" layoutY="157.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Adresse e-mail">
+         <font>
+            <Font size="13.0" />
+         </font>
+      </Text>
+      <Text layoutX="134.0" layoutY="219.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Mot de passe">
+         <font>
+            <Font size="13.0" />
+         </font>
+      </Text>
+      <Text layoutX="211.0" layoutY="360.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Pas de compte ?">
+         <font>
+            <Font size="13.0" />
+         </font>
+      </Text>
+      <TextField id="mailConnection" layoutX="134.0" layoutY="171.0" prefHeight="26.0" prefWidth="326.0" />
+      <TextField id="motDePasseConnection" layoutX="135.0" layoutY="232.0" prefHeight="26.0" prefWidth="326.0" />
+      <Button id="seConnecter" layoutX="134.0" layoutY="304.0" mnemonicParsing="false" prefHeight="26.0" prefWidth="325.0" text="Se Connecter" textAlignment="CENTER" textFill="#00710d" />
+      <Label id="messageErreurConnection" layoutX="134.0" layoutY="272.0" prefHeight="18.0" prefWidth="326.0" textFill="#c10000">
+         <font>
+            <Font size="14.0" />
+         </font>
+      </Label>
+      <Hyperlink id="PassageInscription" layoutX="305.0" layoutY="344.0" text="S'inscrir" textFill="#00710d" />
+   </children>
+</AnchorPane>

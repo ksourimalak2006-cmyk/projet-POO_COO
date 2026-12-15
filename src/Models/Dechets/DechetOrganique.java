@@ -1,4 +1,4 @@
-package Models;
+package Models.Dechets;
 
 import Models.enums.TypeOrganique;
 import Models.exceptions.PoidsInvalideException;

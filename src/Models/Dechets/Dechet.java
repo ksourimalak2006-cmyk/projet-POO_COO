@@ -1,5 +1,5 @@
 
-package Models;
+package Models.Dechets;
 
 import Models.exceptions.PoidsInvalideException;
 import java.time.LocalDate;
