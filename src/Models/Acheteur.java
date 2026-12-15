@@ -3,6 +3,7 @@ package Models;
 import Models.enums.TypeAcheteur;
 import Models.enums.TypeOrganique;
 import Models.exceptions.CapaciteDepasseeException;
+import Models.Dechets.*;
 
 import java.util.ArrayList;
 import java.util.Collections;

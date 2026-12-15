@@ -1,7 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
-<?xml version="1.0" encoding="UTF-8"?>
-
 <?import javafx.collections.*?>
 <?import javafx.geometry.Insets?>
 <?import javafx.scene.chart.*?>
@@ -11,7 +9,7 @@
 <!-- Quand le contrôleur existe, ajouter sur la balise racine :
      fx:controller="controllers.ConnexionController"
      puis les onAction="#methode" sur les boutons. -->
-<StackPane xmlns="http://javafx.com/javafx/17" xmlns:fx="http://javafx.com/fxml/1" stylesheets="@style.css" styleClass="fond" prefWidth="900" prefHeight="600">
+<StackPane xmlns="http://javafx.com/javafx/17" xmlns:fx="http://javafx.com/fxml/1" stylesheets="@style.css" styleClass="fond" prefWidth="900" prefHeight="600"  fx:controller="Controller.ConnexionController" >
    <VBox alignment="CENTER" spacing="12" styleClass="carte" prefWidth="380" maxWidth="380" maxHeight="-Infinity">
       <padding><Insets top="28" right="28" bottom="28" left="28"/></padding>
       <Label text="EcoCity" styleClass="titre"/>

@@ -1,5 +1,9 @@
+package Services;
+
 import java.util.ArrayList;
 import java.util.List;
+import Models.*;
+import Models.exceptions.CapaciteDepasseeException;
 
 public class GestionnaireCentral {
 
@@ -35,7 +39,7 @@ public class GestionnaireCentral {
     }
 
     // Réservation d'une annonce
-    public void reserverAnnonce(int id, Acheteur acheteur) {
+    public void reserverAnnonce (int id, Acheteur acheteur) throws CapaciteDepasseeException {
 
         Annonce annonce = rechercherAnnonce(id);
 

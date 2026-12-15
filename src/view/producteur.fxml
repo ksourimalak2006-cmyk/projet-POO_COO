@@ -1,102 +1,93 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
-<?import java.lang.String?>
-<?import javafx.collections.FXCollections?>
+<?import javafx.collections.*?>
 <?import javafx.geometry.Insets?>
-<?import javafx.scene.control.Button?>
-<?import javafx.scene.control.ComboBox?>
-<?import javafx.scene.control.DatePicker?>
-<?import javafx.scene.control.Label?>
-<?import javafx.scene.control.TableColumn?>
-<?import javafx.scene.control.TableView?>
-<?import javafx.scene.control.TextField?>
-<?import javafx.scene.layout.BorderPane?>
-<?import javafx.scene.layout.HBox?>
-<?import javafx.scene.layout.Region?>
-<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.chart.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
 
 <!-- Quand le contrôleur existe, ajouter sur la balise racine :
      fx:controller="controllers.ProducteurController"
      puis les onAction="#methode" sur les boutons. -->
-
-<BorderPane prefHeight="600" prefWidth="900" styleClass="fond" stylesheets="@style.css" xmlns="http://javafx.com/javafx/27.0.1.1" xmlns:fx="http://javafx.com/fxml/1">
+<?import java.lang.String?>
+<BorderPane xmlns="http://javafx.com/javafx/17" xmlns:fx="http://javafx.com/fxml/1" stylesheets="@style.css" styleClass="fond" prefWidth="900" prefHeight="600" fx:controller="Controller.ProducteurController" >
    <top>
-      <HBox alignment="CENTER_LEFT" spacing="12" styleClass="topbar">
-         <Label styleClass="logo" text="EcoCity" />
-         <Label styleClass="role-top" text="Espace producteur" />
-         <Region HBox.hgrow="ALWAYS" />
-         <Button fx:id="btnNavNotifications" styleClass="topbar-btn" text="Notifications" />
-         <Button fx:id="btnDeconnexion" styleClass="topbar-btn" text="Se déconnecter" />
+      <HBox styleClass="topbar" alignment="CENTER_LEFT" spacing="12">
+         <Label text="EcoCity" styleClass="logo"/>
+         <Label text="Espace producteur" styleClass="role-top"/>
+         <Region HBox.hgrow="ALWAYS"/>
+         <Button fx:id="btnNavNotifications" text="Notifications" styleClass="topbar-btn"/>
+         <Button fx:id="btnDeconnexion" text="Se déconnecter" styleClass="topbar-btn"/>
       </HBox>
    </top>
    <center>
       <VBox spacing="12">
-         <padding><Insets bottom="14" left="18" right="18" top="14" /></padding>
+         <padding><Insets top="14" right="18" bottom="14" left="18"/></padding>
          <HBox spacing="12">
             <VBox styleClass="stat" HBox.hgrow="ALWAYS">
-               <Label styleClass="stat-label" text="Total vendu" />
-               <Label fx:id="totalVenduLabel" styleClass="stat-valeur" text="—" />
+               <Label text="Total vendu" styleClass="stat-label"/>
+               <Label fx:id="totalVenduLabel" text="—" styleClass="stat-valeur"/>
             </VBox>
             <VBox styleClass="stat" HBox.hgrow="ALWAYS">
-               <Label styleClass="stat-label" text="Kg valorisés" />
-               <Label fx:id="kgValorisesLabel" styleClass="stat-valeur" text="—" />
+               <Label text="Kg valorisés" styleClass="stat-label"/>
+               <Label fx:id="kgValorisesLabel" text="—" styleClass="stat-valeur"/>
             </VBox>
             <VBox styleClass="stat" HBox.hgrow="ALWAYS">
-               <Label styleClass="stat-label" text="CO₂ évité" />
-               <Label fx:id="co2EviteLabel" styleClass="stat-valeur" text="—" />
+               <Label text="CO₂ évité" styleClass="stat-label"/>
+               <Label fx:id="co2EviteLabel" text="—" styleClass="stat-valeur"/>
             </VBox>
             <VBox styleClass="stat" HBox.hgrow="ALWAYS">
-               <Label styleClass="stat-label" text="Badge" />
-               <Label fx:id="badgeLabel" styleClass="stat-valeur" text="—" />
+               <Label text="Badge" styleClass="stat-label"/>
+               <Label fx:id="badgeLabel" text="—" styleClass="stat-valeur"/>
             </VBox>
          </HBox>
          <HBox spacing="12" VBox.vgrow="ALWAYS">
-            <VBox minWidth="330" prefWidth="330" spacing="8" styleClass="panel">
-               <Label styleClass="panel-titre" text="Publier un lot" />
+            <VBox styleClass="panel" spacing="8" prefWidth="330" minWidth="330">
+               <Label text="Publier un lot" styleClass="panel-titre"/>
                <HBox spacing="10">
                   <VBox spacing="4" HBox.hgrow="ALWAYS">
-                     <Label styleClass="champ-label" text="Type de déchet" />
-                     <ComboBox fx:id="typeDechetCombo" maxWidth="Infinity" promptText="Choisir"><items><FXCollections fx:factory="observableArrayList"><String fx:value="Carton" /><String fx:value="Plastique" /><String fx:value="Verre" /><String fx:value="Métal" /><String fx:value="Alimentaire" /><String fx:value="Vert" /><String fx:value="Huile" /></FXCollections></items></ComboBox>
+                     <Label text="Type de déchet" styleClass="champ-label"/>
+                     <ComboBox fx:id="typeDechetCombo" promptText="Choisir" maxWidth="Infinity"><items><FXCollections fx:factory="observableArrayList"><String fx:value="Carton"/><String fx:value="Plastique"/><String fx:value="Verre"/><String fx:value="Métal"/><String fx:value="Alimentaire"/><String fx:value="Vert"/><String fx:value="Huile"/></FXCollections></items></ComboBox>
                   </VBox>
                   <VBox spacing="4" HBox.hgrow="ALWAYS">
-                     <Label styleClass="champ-label" text="Poids (kg)" />
-                     <TextField fx:id="poidsField" promptText="12" />
+                     <Label text="Poids (kg)" styleClass="champ-label"/>
+                     <TextField fx:id="poidsField" promptText="12"/>
                   </VBox>
                </HBox>
                <HBox spacing="10">
                   <VBox spacing="4" HBox.hgrow="ALWAYS">
-                     <Label styleClass="champ-label" text="Qualité du tri" />
-                     <ComboBox fx:id="qualiteCombo" maxWidth="Infinity" promptText="Choisir"><items><FXCollections fx:factory="observableArrayList"><String fx:value="Parfait" /><String fx:value="Correct" /><String fx:value="Mélange" /></FXCollections></items></ComboBox>
+                     <Label text="Qualité du tri" styleClass="champ-label"/>
+                     <ComboBox fx:id="qualiteCombo" promptText="Choisir" maxWidth="Infinity"><items><FXCollections fx:factory="observableArrayList"><String fx:value="Parfait"/><String fx:value="Correct"/><String fx:value="Mélange"/></FXCollections></items></ComboBox>
                   </VBox>
                   <VBox spacing="4" HBox.hgrow="ALWAYS">
-                     <Label styleClass="champ-label" text="Disponible le" />
-                     <DatePicker fx:id="dateDispoPicker" maxWidth="Infinity" />
+                     <Label text="Disponible le" styleClass="champ-label"/>
+                     <DatePicker fx:id="dateDispoPicker" maxWidth="Infinity"/>
                   </VBox>
                </HBox>
-               <Label fx:id="prixLabel" maxWidth="Infinity" styleClass="info" text="Prix indicatif : — DT" />
-               <Label fx:id="consigneLabel" maxWidth="Infinity" styleClass="info" text="" wrapText="true" />
-               <Button fx:id="btnPublier" maxWidth="Infinity" styleClass="bouton" text="Publier" />
+               <Label fx:id="prixLabel" text="Prix indicatif : — DT" styleClass="info" maxWidth="Infinity"/>
+               <Label fx:id="consigneLabel" text="" styleClass="info" wrapText="true" maxWidth="Infinity"/>
+               <Button fx:id="btnPublier" text="Publier" styleClass="bouton" maxWidth="Infinity"/>
             </VBox>
-            <VBox maxWidth="Infinity" spacing="8" styleClass="panel" HBox.hgrow="ALWAYS">
-               <Label styleClass="panel-titre" text="Mes annonces" />
+            <VBox styleClass="panel" spacing="8" HBox.hgrow="ALWAYS" maxWidth="Infinity">
+               <Label text="Mes annonces" styleClass="panel-titre"/>
                <TableView fx:id="annoncesTable" VBox.vgrow="ALWAYS">
                   <columns>
-                     <TableColumn fx:id="colType" text="Type" />
-                     <TableColumn fx:id="colPoids" text="Poids" />
-                     <TableColumn fx:id="colStatut" text="Statut" />
+                     <TableColumn fx:id="colType" text="Type"/>
+                     <TableColumn fx:id="colPoids" text="Poids"/>
+                     <TableColumn fx:id="colStatut" text="Statut"/>
                   </columns>
                   <columnResizePolicy>
-                     <TableView fx:constant="CONSTRAINED_RESIZE_POLICY" />
+                     <TableView fx:constant="CONSTRAINED_RESIZE_POLICY"/>
                   </columnResizePolicy>
                </TableView>
-               <Button fx:id="btnRetirer" styleClass="bouton-secondaire" text="Retirer le lot sélectionné" />
+               <Button fx:id="btnRetirer" text="Retirer le lot sélectionné" styleClass="bouton-secondaire"/>
             </VBox>
          </HBox>
       </VBox>
    </center>
    <bottom>
-      <Label fx:id="messageLabel" styleClass="erreur" text="" wrapText="true">
-         <padding><Insets bottom="10" left="18" right="18" top="0" /></padding>
+      <Label fx:id="messageLabel" text="" styleClass="erreur" wrapText="true">
+         <padding><Insets top="0" right="18" bottom="10" left="18"/></padding>
       </Label>
    </bottom>
 </BorderPane>

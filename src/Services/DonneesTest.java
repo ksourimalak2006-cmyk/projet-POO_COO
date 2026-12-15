@@ -1,8 +1,15 @@
+package Services;
+
 import java.time.LocalDate;
+import Models.*;
+import Models.enums.*;
+import Models.Dechets.*;
+import Models.exceptions.PoidsInvalideException;
+import Services.GestionnaireCentral;
 
 public class DonneesTest {
 
-    public static void charger(GestionnaireCentral gestionnaire) {
+    public static void charger(GestionnaireCentral gestionnaire) throws PoidsInvalideException {
 
         // Création des acheteurs
         Acheteur acheteur1 = new Acheteur(
@@ -57,11 +64,11 @@ public class DonneesTest {
 
         // Création des annonces
         Annonce annonce1 = new Annonce(
-                1, producteur1, recyclable
+                 producteur1, recyclable
         );
 
         Annonce annonce2 = new Annonce(
-                2, producteur1, organique
+                 producteur1, organique
         );
 
         // Ajout au gestionnaire central

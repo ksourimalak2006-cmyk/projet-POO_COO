@@ -9,7 +9,7 @@
 <!-- Quand le contrôleur existe, ajouter sur la balise racine :
      fx:controller="controllers.AdminController"
      puis les onAction="#methode" sur les boutons. -->
-<BorderPane xmlns="http://javafx.com/javafx/17" xmlns:fx="http://javafx.com/fxml/1" stylesheets="@style.css" styleClass="fond" prefWidth="900" prefHeight="600">
+<BorderPane xmlns="http://javafx.com/javafx/17" xmlns:fx="http://javafx.com/fxml/1" stylesheets="@style.css" styleClass="fond" prefWidth="900" prefHeight="600"  fx:controller="Controller.AdminController" >
    <top>
       <HBox styleClass="topbar" alignment="CENTER_LEFT" spacing="12">
          <Label text="EcoCity" styleClass="logo"/>

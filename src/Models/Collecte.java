@@ -1,6 +1,10 @@
+package Models;
+
 import java.time.LocalDate;
 import java.util.ArrayList;
 import java.util.List;
+import Models.*;
+import Models.enums.*;
 
 public class Collecte {
 
@@ -64,8 +68,6 @@ public class Collecte {
                 poidsReel,
                 a.getDechet().getQualiteTri()
         );
-
-        acheteur.ajouterQuantiteRecue(poidsReel);
 
         return transaction;
     }

@@ -9,7 +9,8 @@
 <!-- Quand le contrôleur existe, ajouter sur la balise racine :
      fx:controller="controllers.InscriptionController"
      puis les onAction="#methode" sur les boutons. -->
-<StackPane xmlns="http://javafx.com/javafx/17" xmlns:fx="http://javafx.com/fxml/1" stylesheets="@style.css" styleClass="fond" prefWidth="900" prefHeight="600">
+<?import java.lang.String?>
+<StackPane xmlns="http://javafx.com/javafx/17" xmlns:fx="http://javafx.com/fxml/1" stylesheets="@style.css" styleClass="fond" prefWidth="900" prefHeight="600" fx:controller="Controller.InscriptionController" >
    <VBox alignment="CENTER" spacing="10" styleClass="carte" prefWidth="560" maxWidth="560" maxHeight="-Infinity">
       <padding><Insets top="24" right="28" bottom="24" left="28"/></padding>
       <Label text="EcoCity" styleClass="titre"/>
