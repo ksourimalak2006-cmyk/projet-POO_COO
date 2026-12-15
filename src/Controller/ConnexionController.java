@@ -2,44 +2,42 @@ package Controller;
 
 import Models.Utilisateur;
 import Services.AuthService;
+import Services.SessionManager;
 import javafx.fxml.FXML;
+import javafx.scene.control.Button;
+import javafx.scene.control.Hyperlink;
 import javafx.scene.control.Label;
 import javafx.scene.control.PasswordField;
 import javafx.scene.control.TextField;
-
-import java.util.function.Consumer;
 
 public class ConnexionController {
 
     @FXML private TextField emailField;
     @FXML private PasswordField motDePasseField;
-    @FXML private Label messageLabel;
+    @FXML private Label erreurLabel;
+    @FXML private Button btnConnexion;
+    @FXML private Hyperlink lienInscription;
 
-    private AuthService authService;
-    private Consumer<Utilisateur> onConnexionReussie;   // navigation gérée par l'écran principal
-    private Runnable onCreerCompte;
-
-    public void setAuthService(AuthService authService) { this.authService = authService; }
-    public void setOnConnexionReussie(Consumer<Utilisateur> action) { this.onConnexionReussie = action; }
-    public void setOnCreerCompte(Runnable action) { this.onCreerCompte = action; }
+    private final SessionManager session = SessionManager.getInstance();
 
     @FXML
-    private void handleSeConnecter() {
-        try {
-            Utilisateur u = authService.authentifier(emailField.getText(), motDePasseField.getText());
-            messageLabel.setText("");
-            motDePasseField.clear();
-            if (onConnexionReussie != null) {
-                onConnexionReussie.accept(u);   // u.getRole() -> "Producteur" / "Acheteur" / "Administrateur"
-            }
-        } catch (AuthService.AuthException e) {
-            messageLabel.setText(e.getMessage());
-            motDePasseField.clear();
-        }
+    private void initialize() {
+        btnConnexion.setOnAction(e -> seConnecter());
+        motDePasseField.setOnAction(e -> seConnecter());   // touche Entrée
+        lienInscription.setOnAction(e ->
+                session.afficher(lienInscription, SessionManager.VUE_INSCRIPTION));
     }
 
-    @FXML
-    private void handleCreerCompte() {
-        if (onCreerCompte != null) onCreerCompte.run();
+    private void seConnecter() {
+        try {
+            Utilisateur u = session.getAuthService()
+                    .authentifier(emailField.getText(), motDePasseField.getText());
+            session.setUtilisateurCourant(u);
+            session.afficher(btnConnexion, session.vuePourRole(u.getRole()));
+        } catch (AuthService.AuthException ex) {
+            erreurLabel.setText(ex.getMessage());
+            erreurLabel.setVisible(true);
+            erreurLabel.setManaged(true);
+        }
     }
 }

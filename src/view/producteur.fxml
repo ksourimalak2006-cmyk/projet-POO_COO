@@ -6,9 +6,7 @@
 <?import javafx.scene.control.*?>
 <?import javafx.scene.layout.*?>
 
-<!-- Quand le contrôleur existe, ajouter sur la balise racine :
-     fx:controller="controllers.ProducteurController"
-     puis les onAction="#methode" sur les boutons. -->
+
 <?import java.lang.String?>
 <BorderPane xmlns="http://javafx.com/javafx/17" xmlns:fx="http://javafx.com/fxml/1" stylesheets="@style.css" styleClass="fond" prefWidth="900" prefHeight="600" fx:controller="Controller.ProducteurController" >
    <top>
