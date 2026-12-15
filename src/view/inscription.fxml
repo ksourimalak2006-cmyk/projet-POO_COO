@@ -1,88 +1,59 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
-<?import javafx.scene.control.Button?>
-<?import javafx.scene.control.ComboBox?>
-<?import javafx.scene.control.Hyperlink?>
-<?import javafx.scene.control.Label?>
-<?import javafx.scene.control.TextField?>
-<?import javafx.scene.layout.AnchorPane?>
-<?import javafx.scene.shape.Rectangle?>
-<?import javafx.scene.text.Font?>
-<?import javafx.scene.text.Text?>
+<?import javafx.collections.*?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.chart.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
 
-
-<AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/27.0.1.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="CONTROLLER_NAME">
-   <children>
-      <Rectangle arcHeight="5.0" arcWidth="5.0" fill="WHITE" height="379.0" layoutX="89.0" layoutY="11.0" stroke="#c48c00" strokeType="INSIDE" width="423.0" />
-      <Text fill="#00710d" layoutX="233.0" layoutY="47.0" strokeType="OUTSIDE" strokeWidth="0.0" text="EcoCity">
-         <font>
-            <Font name="Arial Bold Italic" size="36.0" />
-         </font>
-      </Text>
-      <Text fill="#00710d" layoutX="170.0" layoutY="74.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Connectez-vous à votre espace">
-         <font>
-            <Font name="System Bold" size="18.0" />
-         </font>
-      </Text>
-      <Label layoutX="103.0" layoutY="89.0" prefHeight="18.0" prefWidth="134.0" text="Nom ou etablissement">
-         <font>
-            <Font size="13.0" />
-         </font>
-      </Label>
-      <Label layoutX="325.0" layoutY="89.0" prefHeight="18.0" prefWidth="134.0" text="Adresse e-mail">
-         <font>
-            <Font size="13.0" />
-         </font>
-      </Label>
-      <Label layoutX="103.0" layoutY="145.0" prefHeight="18.0" prefWidth="134.0" text="Télèphone">
-         <font>
-            <Font size="13.0" />
-         </font>
-      </Label>
-      <Label layoutX="103.0" layoutY="194.0" prefHeight="18.0" prefWidth="134.0" text="Role">
-         <font>
-            <Font size="13.0" />
-         </font>
-      </Label>
-      <Label layoutX="103.0" layoutY="244.0" prefHeight="18.0" prefWidth="134.0" text="Mot de passe">
-         <font>
-            <Font size="13.0" />
-         </font>
-      </Label>
-      <Label layoutX="324.0" layoutY="145.0" prefHeight="18.0" prefWidth="134.0" text="Adresse">
-         <font>
-            <Font size="13.0" />
-         </font>
-      </Label>
-      <Label layoutX="324.0" layoutY="194.0" prefHeight="18.0" prefWidth="134.0" text="Catégorie">
-         <font>
-            <Font size="13.0" />
-         </font>
-      </Label>
-      <Label layoutX="324.0" layoutY="244.0" prefHeight="19.0" prefWidth="162.0" text="Confirmer le mot de passe">
-         <font>
-            <Font size="13.0" />
-         </font>
-      </Label>
-      <Button id="CreationCompte" layoutX="138.0" layoutY="330.0" mnemonicParsing="false" prefHeight="26.0" prefWidth="325.0" text="Cree un compte" textAlignment="CENTER" textFill="#00710d" />
-      <TextField id="NomEtablissementConnection" layoutX="104.0" layoutY="110.0" />
-      <TextField id="EmailConnection" layoutX="317.0" layoutY="110.0" />
-      <TextField id="TelephoneConnection" layoutX="104.0" layoutY="168.0" />
-      <TextField id="AdresseConnection" layoutX="317.0" layoutY="168.0" />
-      <TextField id="MotDePasseConnection" layoutX="105.0" layoutY="263.0" />
-      <TextField id="MotDePasseConnectionVerification" layoutX="318.0" layoutY="263.0" />
-      <Label id="messageErreurCreation" layoutX="137.0" layoutY="301.0" prefHeight="18.0" prefWidth="326.0" textFill="#c10000">
-         <font>
-            <Font size="14.0" />
-         </font>
-      </Label>
-      <Text layoutX="190.0" layoutY="381.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Vous avez un compte ?">
-         <font>
-            <Font size="13.0" />
-         </font>
-      </Text>
-      <Hyperlink id="PassageConnection" layoutX="325.0" layoutY="364.0" text="Se connecter" textFill="#00710d" />
-      <ComboBox id="RoleConnection" layoutX="104.0" layoutY="218.0" prefWidth="150.0" />
-      <ComboBox id="CategorieConnection" layoutX="317.0" layoutY="218.0" prefWidth="150.0" />
-   </children>
-</AnchorPane>
+<!-- Quand le contrôleur existe, ajouter sur la balise racine :
+     fx:controller="controllers.InscriptionController"
+     puis les onAction="#methode" sur les boutons. -->
+<StackPane xmlns="http://javafx.com/javafx/17" xmlns:fx="http://javafx.com/fxml/1" stylesheets="@style.css" styleClass="fond" prefWidth="900" prefHeight="600">
+   <VBox alignment="CENTER" spacing="10" styleClass="carte" prefWidth="560" maxWidth="560" maxHeight="-Infinity">
+      <padding><Insets top="24" right="28" bottom="24" left="28"/></padding>
+      <Label text="EcoCity" styleClass="titre"/>
+      <Label text="Créer un compte" styleClass="sous-titre"/>
+      <GridPane hgap="10" vgap="10">
+         <columnConstraints>
+            <ColumnConstraints percentWidth="50"/>
+            <ColumnConstraints percentWidth="50"/>
+         </columnConstraints>
+         <VBox spacing="4" GridPane.columnIndex="0" GridPane.rowIndex="0">
+            <Label text="Nom ou établissement" styleClass="champ-label"/>
+            <TextField fx:id="nomField" promptText="Resto Le Jardin"/>
+         </VBox>
+         <VBox spacing="4" GridPane.columnIndex="1" GridPane.rowIndex="0">
+            <Label text="Adresse e-mail" styleClass="champ-label"/>
+            <TextField fx:id="emailField" promptText="nom@exemple.com"/>
+         </VBox>
+         <VBox spacing="4" GridPane.columnIndex="0" GridPane.rowIndex="1">
+            <Label text="Téléphone" styleClass="champ-label"/>
+            <TextField fx:id="telephoneField" promptText="20 123 456"/>
+         </VBox>
+         <VBox spacing="4" GridPane.columnIndex="1" GridPane.rowIndex="1">
+            <Label text="Adresse" styleClass="champ-label"/>
+            <TextField fx:id="adresseField" promptText="Ben Arous"/>
+         </VBox>
+         <VBox spacing="4" GridPane.columnIndex="0" GridPane.rowIndex="2">
+            <Label text="Rôle" styleClass="champ-label"/>
+            <ComboBox fx:id="roleCombo" promptText="Choisir un rôle" maxWidth="Infinity"><items><FXCollections fx:factory="observableArrayList"><String fx:value="Producteur"/><String fx:value="Acheteur"/></FXCollections></items></ComboBox>
+         </VBox>
+         <VBox spacing="4" GridPane.columnIndex="1" GridPane.rowIndex="2">
+            <Label text="Catégorie" styleClass="champ-label"/>
+            <ComboBox fx:id="categorieCombo" promptText="Choisir une catégorie" maxWidth="Infinity"/>
+         </VBox>
+         <VBox spacing="4" GridPane.columnIndex="0" GridPane.rowIndex="3">
+            <Label text="Mot de passe" styleClass="champ-label"/>
+            <PasswordField fx:id="motDePasseField"/>
+         </VBox>
+         <VBox spacing="4" GridPane.columnIndex="1" GridPane.rowIndex="3">
+            <Label text="Confirmer le mot de passe" styleClass="champ-label"/>
+            <PasswordField fx:id="confirmationField"/>
+         </VBox>
+      </GridPane>
+      <Label fx:id="messageLabel" text="Votre compte sera activé après validation par un administrateur." styleClass="info" wrapText="true" maxWidth="Infinity"/>
+      <Button fx:id="btnInscription" text="Créer mon compte" maxWidth="Infinity" styleClass="bouton"/>
+      <Hyperlink fx:id="lienConnexion" text="Déjà un compte ? Se connecter"/>
+   </VBox>
+</StackPane>

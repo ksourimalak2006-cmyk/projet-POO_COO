@@ -1,19 +1,35 @@
-.fond {-fx-background-color: #f4f1e6; }
-        .carte { -fx-background-color: white;
-        -fx-background-radius: 10;
-        -fx-border-color: #d9d4bf;
-        -fx-border-radius: 10; }
+.fond { -fx-background-color: #f4f1e6; }
+.carte { -fx-background-color: white; -fx-background-radius: 10; -fx-border-color: #d9d4bf; -fx-border-radius: 10; }
+.titre { -fx-font-size: 28px; -fx-font-weight: bold; -fx-text-fill: #1f5a38; }
+.sous-titre { -fx-text-fill: #4a5a4f; }
+.champ-label { -fx-text-fill: #4a5a4f; -fx-font-size: 12px; }
+.erreur { -fx-text-fill: #8c1d18; }
+.info { -fx-background-color: #e8f1ea; -fx-text-fill: #1f5a38; -fx-padding: 8 10 8 10; -fx-background-radius: 6; -fx-font-size: 12px; }
+.bouton { -fx-background-color: #2e7d4f; -fx-text-fill: white; -fx-font-weight: bold; -fx-background-radius: 6; -fx-cursor: hand; -fx-padding: 8 16 8 16; }
+.bouton:hover { -fx-background-color: #276a43; }
+.bouton-secondaire { -fx-background-color: white; -fx-text-fill: #1f5a38; -fx-border-color: #2e7d4f; -fx-border-radius: 6; -fx-background-radius: 6; -fx-font-weight: bold; -fx-cursor: hand; -fx-padding: 8 16 8 16; }
+.text-field, .password-field, .combo-box, .date-picker { -fx-background-radius: 6; -fx-border-color: #b9b39c; -fx-border-radius: 6; -fx-background-color: white; }
 
-        .titre { -fx-font-size: 28px;
-        -fx-font-weight: bold;
-        -fx-text-fill: #1f5a38; }
+/* Barre latérale */
+.sidebar { -fx-background-color: #1f5a38; }
+.logo { -fx-font-size: 20px; -fx-font-weight: bold; -fx-text-fill: white; }
+.role { -fx-text-fill: #cfe3d6; -fx-font-size: 12px; -fx-padding: 0 0 12 0; }
+.nav-btn { -fx-background-color: transparent; -fx-text-fill: white; -fx-alignment: CENTER_LEFT; -fx-padding: 10 12 10 12; -fx-background-radius: 6; -fx-cursor: hand; }
+.nav-btn:hover { -fx-background-color: #2e7d4f; }
+.nav-actif, .nav-actif:hover { -fx-background-color: #f4f1e6; -fx-text-fill: #1f5a38; -fx-font-weight: bold; }
 
-        .sous-titre { -fx-text-fill: #4a5a4f; }
+/* Cartes et panneaux */
+.panel { -fx-background-color: white; -fx-border-color: #d9d4bf; -fx-border-radius: 8; -fx-background-radius: 8; -fx-padding: 14; }
+.panel-titre { -fx-font-size: 14px; -fx-font-weight: bold; -fx-text-fill: #1f5a38; }
+.stat { -fx-background-color: white; -fx-border-color: #d9d4bf; -fx-border-radius: 8; -fx-background-radius: 8; -fx-padding: 10 14 10 14; }
+.stat-label { -fx-text-fill: #4a5a4f; -fx-font-size: 11px; }
+.stat-valeur { -fx-font-size: 20px; -fx-font-weight: bold; -fx-text-fill: #1f5a38; }
+.table-view .column-header { -fx-background-color: #e6e2d3; }
 
-        .erreur { -fx-text-fill: #8c1d18; }
-
-        .bouton { -fx-background-color: #2e7d4f;
-        -fx-text-fill: white;
-        -fx-font-weight: bold;
-        -fx-background-radius: 6;
-        -fx-cursor: hand; }
+/* Barre du haut et onglets */
+.topbar { -fx-background-color: #1f5a38; -fx-padding: 10 18 10 18; }
+.role-top { -fx-text-fill: #cfe3d6; -fx-font-size: 12px; }
+.topbar-label { -fx-text-fill: white; -fx-font-size: 12px; }
+.topbar-btn { -fx-background-color: transparent; -fx-text-fill: white; -fx-border-color: #cfe3d6; -fx-border-radius: 6; -fx-background-radius: 6; -fx-cursor: hand; }
+.topbar-btn:hover { -fx-background-color: #2e7d4f; }
+.tab-pane > .tab-content-area { -fx-background-color: #f4f1e6; }
