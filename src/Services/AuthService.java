@@ -30,7 +30,7 @@ public class AuthService {
 
     // ---------- Connexion ----------
     public Utilisateur authentifier(String email, String mdp) throws AuthException {
-        if (email == null || email.isBlank() || mdp == null || mdp.isEmpty()) {
+        if (email == null || email.trim().isEmpty() || mdp == null || mdp.isEmpty()) {
             throw new AuthException("Veuillez saisir votre e-mail et votre mot de passe.");
         }
         Utilisateur u = trouverParEmail(email);
@@ -75,12 +75,12 @@ public class AuthService {
 
     private void verifierChampsCommuns(String nom, String email, String mdp,
                                        String telephone, String adresse) throws AuthException {
-        if (nom == null || nom.isBlank()) throw new AuthException("Le nom est obligatoire.");
+        if (nom == null || nom.trim().isEmpty()) throw new AuthException("Le nom est obligatoire.");
         if (email == null || !EMAIL.matcher(email.trim()).matches()) throw new AuthException("Adresse e-mail invalide.");
         if (trouverParEmail(email) != null) throw new AuthException("Cette adresse e-mail est déjà utilisée."); // RG02
         if (mdp == null || mdp.length() < 6) throw new AuthException("Le mot de passe doit contenir au moins 6 caractères.");
         if (telephone == null || !TELEPHONE.matcher(telephone.trim()).matches()) throw new AuthException("Numéro de téléphone invalide.");
-        if (adresse == null || adresse.isBlank()) throw new AuthException("L'adresse est obligatoire.");
+        if (adresse == null || adresse.trim().isEmpty()) throw new AuthException("L'adresse est obligatoire.");
     }
 }
 
